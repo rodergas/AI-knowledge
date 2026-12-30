@@ -1,0 +1,72 @@
+[
+  {
+    "id": "forja-001",
+    "title": "Weekly Group Class Timetable",
+    "source": "Forja Fitness website – Classes",
+    "date": "2026-09-01",
+    "text": "Forja Fitness offers group classes from Monday to Saturday. On Mondays and Wednesdays, Body Pump runs at 18:00 with Javier Lozano and Yoga at 20:00 with Marta Sanz. On Tuesdays, the Spinning class at 19:00 is led by Lucía Berbegal, followed by HIIT at 20:00 with Javier Lozano. On Thursdays there is Pilates at 10:00 and Spinning at 19:00, both with Marta Sanz. Saturday mornings feature an open Functional Training session at 11:00. Timetables may change during August."
+  },
+  {
+    "id": "forja-002",
+    "title": "Meet Our Coaching Team",
+    "source": "Forja Fitness website – Team",
+    "date": "2026-06-15",
+    "text": "Our coaches combine sports science backgrounds with years of hands-on experience. Javier Lozano holds a degree in Physical Activity and Sport Sciences and specialises in strength and conditioning. Marta Sanz is a certified yoga and Pilates instructor with a background in physiotherapy. Lucía Berbegal is a former competitive cyclist and holds the Indoor Cycling Level 2 certification issued by the Aragon Indoor Cycling Federation (FACI). All coaches renew their first-aid training every two years."
+  },
+  {
+    "id": "forja-003",
+    "title": "FACI Certification Levels – Session Requirements",
+    "source": "Aragon Indoor Cycling Federation (FACI) – Regulations handbook",
+    "date": "2025-11-20",
+    "text": "The Federation recognises three instructor certification levels. Level 1 instructors may lead sessions of up to 25 participants with no additional equipment requirements. Level 2 instructors deliver high-intensity, zone-based programmes; any session led by a Level 2 instructor must cap attendance at 18 participants, and every participant must wear a heart-rate monitor for the full session. Level 3 instructors are qualified to train and assess other instructors and may run sessions of up to 12 participants in clinical or rehabilitation settings."
+  },
+  {
+    "id": "forja-004",
+    "title": "Policy on Temporary Suspension of Membership",
+    "source": "Forja Fitness – Membership Terms and Conditions, Section 7",
+    "date": "2026-01-10",
+    "text": "Members holding an active monthly or annual plan may request a temporary suspension of their membership. The suspension period shall be no shorter than fifteen (15) consecutive days and shall not exceed three (3) months per calendar year. Requests must be submitted in writing at reception or via the members' portal no fewer than seven (7) days prior to the intended commencement date. During the suspension period, a reduced maintenance fee of €5 per month shall apply, and access to facilities and group classes shall be revoked. Membership shall resume automatically upon expiry of the approved period."
+  },
+  {
+    "id": "forja-005",
+    "title": "Membership Plans and Prices",
+    "source": "Forja Fitness website – Pricing",
+    "date": "2026-01-10",
+    "text": "We offer three plans. Basic (€29/month) gives access to the weight room and cardio area during staffed hours. Plus (€39/month) adds unlimited group classes, including Spinning, Yoga and HIIT. Premium (€55/month) includes everything in Plus, plus one personal training session per month and access to the sauna. Annual payment gets two months free on any plan. Students under 26 receive a 15% discount on Basic and Plus."
+  },
+  {
+    "id": "forja-006",
+    "title": "Location and Opening Hours",
+    "source": "Forja Fitness website – Contact",
+    "date": "2026-03-02",
+    "text": "Forja Fitness is located at Calle Delicias 48, Zaragoza, a five-minute walk from the Delicias train station. We are open Monday to Friday from 6:30 to 23:00, Saturdays from 8:00 to 21:00, and Sundays from 9:00 to 14:00. Reception is staffed from 8:00 to 21:00 on weekdays. The gym is closed on 25 December, 1 January and 6 January."
+  },
+  {
+    "id": "forja-007",
+    "title": "Our Story",
+    "source": "Forja Fitness website – About us",
+    "date": "2024-05-20",
+    "text": "Forja Fitness was founded in 2019 by siblings Pablo and Elena Gracia in a former blacksmith's workshop, which inspired the name. What began as a small strength-training room with ten members has grown into a neighbourhood gym of more than 600 members. We believe in small groups, qualified coaches and a friendly atmosphere where beginners and athletes train side by side."
+  },
+  {
+    "id": "forja-008",
+    "title": "Facilities",
+    "source": "Forja Fitness – Members' guide",
+    "date": "2025-09-01",
+    "text": "Our 900 m² facility includes a free-weights area, a cardio zone with treadmills and rowing machines, two group class studios, a dedicated cycling studio, changing rooms with lockers, and a sauna for Premium members. Lockers require your own padlock. Towels are available at reception for €1. Free Wi-Fi is available throughout the building."
+  },
+  {
+    "id": "forja-009",
+    "title": "FAQ – Booking Group Classes",
+    "source": "Forja Fitness app – Help centre",
+    "date": "2026-02-14",
+    "text": "Group classes must be booked through the Forja app, opening 48 hours before the class starts. Spinning classes are very popular and places are limited, so we recommend booking as soon as the slot opens. If you cannot attend, please cancel at least 2 hours in advance; three no-shows within a month will block bookings for one week. A waiting list is available for full classes and you will be notified if a place becomes free."
+  },
+  {
+    "id": "forja-010",
+    "title": "New Bikes in the Cycling Studio",
+    "source": "Forja Fitness newsletter",
+    "date": "2025-10-03",
+    "text": "Great news for our riders: the cycling studio has been fully renovated! We have installed 24 brand-new magnetic-resistance bikes with power meters, a new sound system and improved ventilation. The renovation also added a rack of heart-rate monitors that members can borrow free of charge from reception. Come and try the new bikes in any of our Spinning classes."
+  }
+]

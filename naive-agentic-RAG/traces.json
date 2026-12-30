@@ -1,0 +1,424 @@
+[ {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How many people fit in the Tuesday evening spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-005" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 567,
+  "outputTokens" : 90,
+  "latencyMs" : 3212,
+  "answer" : "I don't have that information. The documents provided don't specify the capacity or number of people that fit in the Tuesday evening spinning class. While the timetable mentions that Tuesday's Spinning class runs at 19:00 led by Lucía Berbegal [forja-001], and that Spinning classes are popular with limited places [forja-009], the exact capacity is not stated in these documents."
+}, {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Tuesday evening spinning class capacity",
+    "ids" : [ "forja-009", "forja-001" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2307,
+  "outputTokens" : 168,
+  "latencyMs" : 2127,
+  "answer" : "Based on the documentation I found, I can confirm there is a Tuesday evening Spinning class at 19:00 led by Lucía Berbegal [forja-001]. However, the documentation does not specify the exact capacity or how many people fit in that class. It only mentions that spinning classes are very popular and places are limited [forja-009].\n\nI recommend booking through the Forja app to check the available spots for that specific class, or contacting the gym directly for the capacity information."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Do I need anything special for Tuesday's spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 542,
+  "outputTokens" : 170,
+  "latencyMs" : 1521,
+  "answer" : "Based on the information available, I don't have specific details about what you need to bring for Tuesday's spinning class.\n\nHowever, I can tell you that Tuesday's Spinning class runs at 19:00 and is led by Lucía Berbegal [forja-001]. \n\nWhat I can tell you about the facility is that Forja Fitness has a dedicated cycling studio [forja-008], and towels are available at reception for €1 if you need one [forja-008]. The facility also has changing rooms with lockers (requiring your own padlock) [forja-008].\n\nFor specific information about what to bring or wear for the spinning class, I'd recommend contacting Forja Fitness directly or checking the app for class-specific details."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "spinning class requirements",
+    "ids" : [ "forja-009", "forja-003" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2286,
+  "outputTokens" : 252,
+  "latencyMs" : 2343,
+  "answer" : "Based on the documentation, here's what you need to know about Tuesday's spinning class:\n\n**Booking:** You must book the class through the Forja Fitness app. The booking window opens 48 hours before the class starts, and since spinning classes are very popular with limited spots, it's recommended to book as soon as it opens [forja-009].\n\n**Special Equipment:** Whether you need a heart-rate monitor depends on the instructor's certification level. If the class is led by a Level 2 certified instructor, you'll need to wear a heart-rate monitor for the full session [forja-003].\n\nI'd recommend checking the app to see which instructor is leading Tuesday's class and whether they specify any equipment requirements. If you have any other questions about what to bring or wear, feel free to ask!"
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Can I freeze my membership while I'm travelling?",
+    "ids" : [ "forja-004", "forja-005", "forja-009" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 533,
+  "outputTokens" : 146,
+  "latencyMs" : 1324,
+  "answer" : "Yes, you can temporarily suspend your membership while travelling [forja-004]. Here are the key details:\n\n- **Suspension period**: Minimum 15 consecutive days, maximum 3 months per calendar year\n- **Request process**: Submit your request in writing at reception or via the members' portal at least 7 days before you want the suspension to start\n- **Cost during suspension**: €5 per month maintenance fee applies\n- **Access**: You won't have access to facilities and group classes during the suspension period\n- **Resumption**: Your membership will automatically resume when the suspension period expires\n\nThis option is available if you hold an active monthly or annual plan."
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "temporary suspension of membership freeze",
+    "ids" : [ "forja-004", "forja-005" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2278,
+  "outputTokens" : 226,
+  "latencyMs" : 2084,
+  "answer" : "Yes, you can freeze your membership at Forja Fitness! [forja-004]\n\nHere are the key details:\n\n- **Duration**: You can suspend your membership for a minimum of 15 consecutive days up to a maximum of 3 months per calendar year.\n- **Process**: Submit a written request at reception or through the members' portal at least 7 days before you want the suspension to start.\n- **Cost**: A reduced maintenance fee of €5 per month applies during the suspension period.\n- **Access**: You won't have access to facilities or group classes during this time.\n- **Automatic resumption**: Your membership will automatically resume when the suspension period ends.\n\nThis is a great option if you're planning to travel for a while!"
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How much is the Plus plan?",
+    "ids" : [ "forja-005", "forja-004", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 511,
+  "outputTokens" : 61,
+  "latencyMs" : 1030,
+  "answer" : "According to the pricing information, the Plus plan costs **€39/month** [forja-005].\n\nThis plan includes unlimited group classes (Spinning, Yoga, and HIIT). If you pay annually instead of monthly, you get two months free on any plan."
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Plus plan price cost membership",
+    "ids" : [ "forja-005", "forja-004" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2272,
+  "outputTokens" : 127,
+  "latencyMs" : 1529,
+  "answer" : "The Plus plan costs **€39/month** [forja-005]. It includes unlimited group classes such as Spinning, Yoga, and HIIT, plus access to the weight room and cardio area.\n\nIf you pay annually instead of monthly, you get two months free on any plan, including Plus."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Is there a swimming pool at the gym?",
+    "ids" : [ "forja-008", "forja-005", "forja-001" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 546,
+  "outputTokens" : 74,
+  "latencyMs" : 1016,
+  "answer" : "I don't have that information. Based on the documents provided about Forja Fitness facilities, there is no mention of a swimming pool. The facility includes a free-weights area, cardio zone, group class studios, a cycling studio, changing rooms, and a sauna, but a swimming pool is not listed [forja-008]."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "swimming pool facilities",
+    "ids" : [ "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2196,
+  "outputTokens" : 132,
+  "latencyMs" : 1633,
+  "answer" : "No, Forja Fitness does not have a swimming pool. According to the facilities information [forja-008], the 900 m² facility includes a free-weights area, cardio zone, group class studios, a cycling studio, changing rooms with lockers, and a sauna (for Premium members), but no swimming pool is mentioned."
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Hi! Thanks for your help yesterday.",
+    "ids" : [ "forja-002", "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 465,
+  "outputTokens" : 91,
+  "latencyMs" : 1364,
+  "answer" : "Hello! I appreciate you reaching out, but I should clarify that I'm the Forja Fitness assistant here to help answer questions about our gym, facilities, classes, and coaching team. \n\nI don't have any record of previous interactions, as each conversation starts fresh with me. However, I'm happy to help you with any questions you have about Forja Fitness today! What can I assist you with?"
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "agentic",
+  "searches" : [ ],
+  "modelCalls" : 1,
+  "inputTokens" : 951,
+  "outputTokens" : 63,
+  "latencyMs" : 820,
+  "answer" : "Hello! I appreciate the kind words, but I should let you know that I don't have memory of previous conversations—each chat starts fresh for me. However, I'm happy to help you with any questions about Forja Fitness today! What can I assist you with? \uD83D\uDE0A"
+}, {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How many people fit in the Tuesday evening spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-005" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 567,
+  "outputTokens" : 89,
+  "latencyMs" : 1437,
+  "answer" : "I don't have that information. The documents provided don't specify the capacity or number of people that fit in the Tuesday evening Spinning class. While I can tell you that the Tuesday Spinning class is at 19:00 led by Lucía Berbegal [forja-001], and that Spinning classes have limited places [forja-009], the exact capacity is not mentioned in the available documents."
+}, {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Tuesday evening spinning class capacity",
+    "ids" : [ "forja-009", "forja-001" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2320,
+  "outputTokens" : 181,
+  "latencyMs" : 1935,
+  "answer" : "The documentation confirms there's a Tuesday evening spinning class at 19:00 with Lucía Berbegal [forja-001], but it doesn't specify the exact capacity of how many people fit in that class. The only information I found is that spinning classes are very popular and places are limited, with booking required through the Forja app [forja-009]. \n\nI'd recommend checking the Forja app when you go to book, as it should show the available capacity and current bookings."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Do I need anything special for Tuesday's spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 542,
+  "outputTokens" : 167,
+  "latencyMs" : 1606,
+  "answer" : "Based on the information I have, Tuesday's Spinning class at Forja Fitness runs at 19:00 and is led by Lucía Berbegal [forja-001].\n\nHowever, I don't have specific information about what you need to bring or wear for the Spinning class. For details about what to prepare for this class, I'd recommend contacting Forja Fitness directly or checking the app for any class-specific requirements.\n\nWhat I can tell you is that the gym has changing rooms with lockers (bring your own padlock) and towels are available at reception for €1 [forja-008]. Also, remember to book your place through the Forja app at least 48 hours before the class [forja-009]."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "spinning class requirements what to bring",
+    "ids" : [ "forja-009", "forja-010" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2244,
+  "outputTokens" : 257,
+  "latencyMs" : 2402,
+  "answer" : "Based on the documentation, here's what you need to know for Tuesday's spinning class:\n\n**Booking:** You'll need to book the class through the Forja Fitness app. Classes open for booking 48 hours in advance, and spinning classes are popular with limited spots, so book as soon as the slot opens [forja-009].\n\n**What to bring:** You don't need to bring anything special! The spinning bikes have everything built in, and if you want to use a heart-rate monitor, you can borrow one free of charge from reception [forja-010].\n\n**Cancellation:** If you end up not being able to attend, make sure to cancel at least 2 hours in advance [forja-009].\n\nIs there anything else you'd like to know about the spinning class?"
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Can I freeze my membership while I'm travelling?",
+    "ids" : [ "forja-004", "forja-005", "forja-009" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 533,
+  "outputTokens" : 172,
+  "latencyMs" : 1502,
+  "answer" : "Yes, you can temporarily suspend your membership while travelling. According to Forja Fitness's policy, members with an active monthly or annual plan may request a temporary suspension [forja-004].\n\nHere are the key details:\n\n- **Suspension length**: Minimum 15 consecutive days, maximum 3 months per calendar year\n- **How to request**: Submit a written request at reception or via the members' portal at least 7 days before your intended start date\n- **Cost during suspension**: €5 per month maintenance fee applies\n- **Access**: Facility and group class access is revoked during the suspension period\n- **Resumption**: Your membership will automatically resume when the suspension period expires\n\nThis option allows you to pause your membership without losing it completely while you're away travelling."
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "temporary suspension of membership freeze pause",
+    "ids" : [ "forja-004", "forja-005" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2279,
+  "outputTokens" : 238,
+  "latencyMs" : 2169,
+  "answer" : "Yes, you can freeze your membership at Forja Fitness! [forja-004]\n\nHere are the details:\n\n- **Duration**: You can suspend for a minimum of 15 consecutive days up to a maximum of 3 months per calendar year\n- **Maintenance fee**: During the suspension, you'll pay a reduced fee of €5 per month\n- **How to request**: Submit your request in writing at reception or through the members' portal at least 7 days before you want the suspension to start\n- **Access**: You won't have access to facilities or group classes during the suspension period\n- **Automatic resumption**: Your membership will resume automatically when the suspension period ends\n\nSo if you're travelling for a bit, this could be a good option to avoid paying your full membership fee while you're away!"
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How much is the Plus plan?",
+    "ids" : [ "forja-005", "forja-004", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 511,
+  "outputTokens" : 56,
+  "latencyMs" : 949,
+  "answer" : "The Plus plan is **€39/month** [forja-005].\n\nThis plan includes unlimited group classes (Spinning, Yoga, and HIIT). If you pay annually instead of monthly, you'll receive two months free on any plan."
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Plus plan price membership cost",
+    "ids" : [ "forja-005", "forja-004" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2272,
+  "outputTokens" : 157,
+  "latencyMs" : 1726,
+  "answer" : "The Plus plan costs **€39/month** [forja-005]. This plan includes unlimited group classes (Spinning, Yoga, and HIIT) in addition to access to the weight room and cardio area.\n\nIf you pay annually instead of monthly, you'll get two months free on the Plus plan [forja-005]. Also, if you're a student under 26, you receive a 15% discount [forja-005]."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Is there a swimming pool at the gym?",
+    "ids" : [ "forja-008", "forja-005", "forja-001" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 546,
+  "outputTokens" : 97,
+  "latencyMs" : 1122,
+  "answer" : "Based on the facilities information provided, I don't have confirmation that there is a swimming pool at Forja Fitness. The document lists our 900 m² facility includes a free-weights area, cardio zone, group class studios, a cycling studio, changing rooms, and a sauna for Premium members, but no swimming pool is mentioned [forja-008].\n\nFor confirmation about swimming pool availability, I'd recommend contacting the gym directly."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "swimming pool facilities",
+    "ids" : [ "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2196,
+  "outputTokens" : 136,
+  "latencyMs" : 1597,
+  "answer" : "No, there is no swimming pool at Forja Fitness. According to the facilities information [forja-008], the gym has a 900 m² facility that includes free-weights, cardio equipment, group class studios, a cycling studio, changing rooms, a sauna (for Premium members), and other amenities, but a swimming pool is not mentioned."
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Hi! Thanks for your help yesterday.",
+    "ids" : [ "forja-002", "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 465,
+  "outputTokens" : 65,
+  "latencyMs" : 871,
+  "answer" : "Hello! I appreciate the kind message, but I think there might be a misunderstanding. I'm here to help answer questions about Forja Fitness – our facilities, coaching team, classes, and services. \n\nIs there anything you'd like to know about Forja Fitness today?"
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "agentic",
+  "searches" : [ ],
+  "modelCalls" : 1,
+  "inputTokens" : 951,
+  "outputTokens" : 71,
+  "latencyMs" : 763,
+  "answer" : "Hello! I'm happy to help, but I should mention that I don't have memory of previous conversations—each time we chat, it's a fresh start for me. However, I'm here now and ready to assist you with any questions about Forja Fitness! \uD83D\uDE0A\n\nWhat can I help you with today?"
+}, {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How many people fit in the Tuesday evening spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-005" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 567,
+  "outputTokens" : 121,
+  "latencyMs" : 1379,
+  "answer" : "I don't have that information. The documents provided don't specify the capacity or number of people that fit in the Tuesday evening spinning class. \n\nWhat I can tell you is that spinning classes at Forja Fitness are very popular with limited places, and the Tuesday spinning class runs at 19:00 led by Lucía Berbegal [forja-001]. I recommend booking through the Forja app as soon as the slot opens (48 hours before the class) [forja-009], or joining the waiting list if the class is full."
+}, {
+  "question" : "How many people fit in the Tuesday evening spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Tuesday evening spinning class capacity",
+    "ids" : [ "forja-009", "forja-001" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2307,
+  "outputTokens" : 175,
+  "latencyMs" : 1958,
+  "answer" : "I found that there is a Spinning class on Tuesday at 19:00 led by Lucía Berbegal [forja-001], but the documentation doesn't specify the exact capacity of that class. The only information I found is that spinning classes are very popular and places are limited, requiring booking through the Forja app [forja-009], but the specific number of people who can fit is not mentioned in the available documentation.\n\nI'd recommend contacting Forja Fitness directly to ask about the Tuesday evening spinning class capacity."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Do I need anything special for Tuesday's spinning class?",
+    "ids" : [ "forja-009", "forja-001", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 542,
+  "outputTokens" : 133,
+  "latencyMs" : 1298,
+  "answer" : "Based on the information available, I don't have specific details about what you need to bring or wear for Tuesday's spinning class.\n\nWhat I can tell you is that Tuesday's Spinning class runs at 19:00 and is led by Lucía Berbegal [forja-001]. The class takes place in Forja Fitness's dedicated cycling studio [forja-008].\n\nFor specific requirements about what to bring (such as cycling shoes, water bottle, etc.) or dress code for the spinning class, I'd recommend contacting Forja Fitness directly or checking the app for more detailed class information."
+}, {
+  "question" : "Do I need anything special for Tuesday's spinning class?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "spinning class Tuesday requirements",
+    "ids" : [ "forja-009", "forja-001" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2326,
+  "outputTokens" : 249,
+  "latencyMs" : 2120,
+  "answer" : "Based on the documentation, here's what you need to know about Tuesday's spinning class [forja-001]:\n\n**Requirements:**\n- **Booking**: You must book the class through the Forja app. Bookings open 48 hours before the class starts [forja-009]\n- **Important**: Since spinning classes are very popular and places are limited, it's recommended to book as soon as the slot opens\n- **Cancellation**: If you can't attend, cancel at least 2 hours in advance. Three no-shows within a month will block your bookings for one week\n\n**Class details:**\n- **Time**: Tuesday at 19:00\n- **Coach**: Lucía Berbegal\n\nIs there anything else you'd like to know about the class?"
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Can I freeze my membership while I'm travelling?",
+    "ids" : [ "forja-004", "forja-005", "forja-009" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 533,
+  "outputTokens" : 158,
+  "latencyMs" : 1305,
+  "answer" : "Yes, you can freeze your membership while travelling through a temporary suspension [forja-004]. Here are the key details:\n\n- **Suspension period**: Minimum 15 consecutive days, maximum 3 months per calendar year\n- **Request process**: Submit your request in writing at reception or via the members' portal at least 7 days before you want the suspension to start\n- **Maintenance fee**: You'll pay a reduced fee of €5 per month during the suspension period\n- **Access**: Your access to facilities and group classes will be revoked during this time\n- **Automatic resumption**: Your membership will automatically resume when the suspension period ends\n\nThis option is available if you hold an active monthly or annual plan."
+}, {
+  "question" : "Can I freeze my membership while I'm travelling?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "temporary suspension of membership freeze membership",
+    "ids" : [ "forja-004", "forja-005" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2279,
+  "outputTokens" : 236,
+  "latencyMs" : 2098,
+  "answer" : "Yes, you can freeze your membership while travelling! [forja-004] According to Forja Fitness's membership policy, members with an active monthly or annual plan can request a temporary suspension of their membership. Here are the key details:\n\n- **Duration**: The suspension must be between 15 consecutive days and 3 months per calendar year\n- **Notice required**: You need to submit your request at least 7 days before you want the suspension to start\n- **How to request**: Submit your request in writing at reception or through the members' portal\n- **Cost**: A reduced maintenance fee of €5 per month applies during the suspension period\n- **Access**: You won't have access to facilities and group classes during this time\n- **Automatic resumption**: Your membership will resume automatically when the suspension period ends"
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "How much is the Plus plan?",
+    "ids" : [ "forja-005", "forja-004", "forja-008" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 511,
+  "outputTokens" : 80,
+  "latencyMs" : 1052,
+  "answer" : "According to the information available, the Plus plan at Forja Fitness costs **€39/month** [forja-005].\n\nThis plan includes unlimited group classes (Spinning, Yoga, and HIIT) in addition to access to the weight room and cardio area. If you pay annually instead of monthly, you get two months free on any plan."
+}, {
+  "question" : "How much is the Plus plan?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "Plus plan price membership cost",
+    "ids" : [ "forja-005", "forja-004" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2272,
+  "outputTokens" : 139,
+  "latencyMs" : 1507,
+  "answer" : "The Plus plan is **€39/month** [forja-005]. It includes unlimited group classes (Spinning, Yoga, HIIT) and access to the weight room and cardio area.\n\nIf you pay annually instead of monthly, you get two months free on any plan. Students under 26 also receive a 15% discount on the Plus plan."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Is there a swimming pool at the gym?",
+    "ids" : [ "forja-008", "forja-005", "forja-001" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 546,
+  "outputTokens" : 69,
+  "latencyMs" : 773,
+  "answer" : "Based on the documents provided, there is no swimming pool at Forja Fitness. The facility includes a free-weights area, cardio zone, group class studios, a cycling studio, changing rooms with lockers, and a sauna for Premium members, but a swimming pool is not mentioned [forja-008]."
+}, {
+  "question" : "Is there a swimming pool at the gym?",
+  "system" : "agentic",
+  "searches" : [ {
+    "query" : "swimming pool facilities",
+    "ids" : [ "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 2,
+  "inputTokens" : 2196,
+  "outputTokens" : 129,
+  "latencyMs" : 1612,
+  "answer" : "No, there is no swimming pool at Forja Fitness. According to the facilities guide [forja-008], the gym has a 900 m² facility that includes free-weights, cardio equipment, group class studios, a cycling studio, changing rooms, and a sauna for Premium members, but no pool is mentioned."
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "naive",
+  "searches" : [ {
+    "query" : "Hi! Thanks for your help yesterday.",
+    "ids" : [ "forja-002", "forja-008", "forja-010" ]
+  } ],
+  "modelCalls" : 1,
+  "inputTokens" : 465,
+  "outputTokens" : 92,
+  "latencyMs" : 1156,
+  "answer" : "Hello! I appreciate the message, but I think there may be a misunderstanding. I'm an assistant for Forja Fitness, and I don't have any record of previous interactions with you. Each conversation starts fresh for me.\n\nIs there anything I can help you with today regarding Forja Fitness? I'd be happy to answer questions about our coaching team, facilities, classes, or anything else about the gym!"
+}, {
+  "question" : "Hi! Thanks for your help yesterday.",
+  "system" : "agentic",
+  "searches" : [ ],
+  "modelCalls" : 1,
+  "inputTokens" : 951,
+  "outputTokens" : 37,
+  "latencyMs" : 652,
+  "answer" : "Hi! You're welcome! I'm here to help with any questions you have about Forja Fitness today. What can I assist you with? \uD83D\uDE0A"
+} ]

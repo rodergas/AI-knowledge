@@ -1,3 +1,20 @@
 spring:
   application:
     name: naive-agentic-RAG
+
+rag:
+  base-url: ${OPENAI_BASE_URL:}
+  api-key: ${OPENAI_API_KEY:}
+  chat-model: ${MODEL:}
+  embedding-model: ${EMBED_MODEL:}
+  corpus: classpath:corpus/forja-fitness.json
+  # Relative paths below are resolved against output-dir; empty = the project folder (the one with pom.xml).
+  output-dir:
+  index-path: index.json
+  traces-path: traces.json
+  report-path: results.md
+  runs: 3
+  naive-k: 3
+  agent-tool-k: 2
+  agent-max-iterations: 5
+  runner-enabled: true
